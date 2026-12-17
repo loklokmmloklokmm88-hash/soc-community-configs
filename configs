@@ -1,1 +1,2606 @@
-
+{
+  "name": "Best Config LOL",
+  "description": "",
+  "tags": [],
+  "minecraftVersion": "1.21.11",
+  "larpVersion": "2.2.6",
+  "schemaVersion": 2,
+  "config": {
+    "schema": 2,
+    "ui": {
+      "category": "RENDER",
+      "clickGui": {
+        "page": "Modules",
+        "module": "CustomSky",
+        "query": "",
+        "moduleScroll": 522,
+        "settingScroll": 0
+      },
+      "accent": -1381654,
+      "secondary": -6250336,
+      "bloom": "Off",
+      "blur": "Off",
+      "bloomIntensity": 0.55,
+      "bloomRadius": 1,
+      "hud": {
+        "modules": [
+          0.998780487804878,
+          0
+        ],
+        "notifications": [
+          0.7073490813648294,
+          1
+        ],
+        "target": [
+          0.5931603773584906,
+          0.605543710021322
+        ],
+        "keybinds": [
+          0.011587485515643106,
+          0.17901234567901234
+        ],
+        "inventory": [
+          0.14610778443113773,
+          0.1550561797752809
+        ],
+        "crosshair": [
+          0.5,
+          0.498812351543943
+        ],
+        "armor": [
+          0.5,
+          0.8980891719745223
+        ],
+        "info": [
+          0.04640883977900553,
+          0.06924643584521385
+        ],
+        "island": [
+          0.5,
+          0.015384615384615385
+        ],
+        "keystrokes": [
+          0.5,
+          0.8032407407407407
+        ],
+        "speed": [
+          0.147024504084014,
+          0.2943722943722944
+        ],
+        "effects": [
+          0.14654161781946073,
+          0.42758620689655175
+        ]
+      },
+      "hudStyles": {
+        "modules": {
+          "scale": 0.64,
+          "hidden": false
+        },
+        "notifications": {
+          "scale": 0.68,
+          "hidden": false
+        },
+        "target": {
+          "scale": 0.5,
+          "hidden": false
+        },
+        "keybinds": {
+          "scale": 0.58,
+          "hidden": false
+        },
+        "island": {
+          "scale": 0.84,
+          "hidden": false
+        },
+        "cooldowns": {
+          "scale": 1,
+          "hidden": true
+        },
+        "staffs": {
+          "scale": 1,
+          "hidden": true
+        },
+        "inventory": {
+          "scale": 0.5,
+          "hidden": false
+        },
+        "crosshair": {
+          "scale": 0.88,
+          "hidden": false
+        },
+        "armor": {
+          "scale": 0.8,
+          "hidden": false
+        },
+        "info": {
+          "scale": 0.5,
+          "hidden": false
+        },
+        "keystrokes": {
+          "scale": 0.74,
+          "hidden": false
+        },
+        "speed": {
+          "scale": 0.6,
+          "hidden": false
+        },
+        "effects": {
+          "scale": 0.5,
+          "hidden": false
+        }
+      },
+      "hudEditor": {
+        "x": 1,
+        "y": 0.05,
+        "collapsed": false,
+        "snapping": true,
+        "grid": false
+      }
+    },
+    "modules": {
+      "Aura": {
+        "enabled": false,
+        "keybind": 82,
+        "settings": {
+          "Activation": "Toggle",
+          "Rotation": "Sloth",
+          "Aura Mode": "Blatant",
+          "Combat Version": "1.9",
+          "Attack Range": 4,
+          "Aim Range": 4.9,
+          "FOV": 360,
+          "Players": true,
+          "Mobs": true,
+          "Animals": false,
+          "Invisibles": true,
+          "Naked Players": true,
+          "Criticals": "Adaptive",
+          "Aim Point": "Multipoint",
+          "Predict": false,
+          "Predict Value": 4,
+          "Reach Buffer": 1,
+          "Rotation ETA": true,
+          "Entity Raycast": true,
+          "Dynamic Safe Reach": true,
+          "Predict Criticals": true,
+          "Randomize Timing": false,
+          "Sprint Mode": "Legit",
+          "Through Walls": true,
+          "Wall Bypass": true,
+          "Shield Breaker": true,
+          "Shield Unpress": true,
+          "Raycast": true,
+          "TPS Sync": true,
+          "Eating": true,
+          "Breaking": false,
+          "Placing": false,
+          "In Inventory": false,
+          "In Lava": false,
+          "In Web": false,
+          "In Water": false,
+          "Movement Reference": "Target",
+          "Move Fix": "Silent",
+          "Min CPS": 8,
+          "Max CPS": 11,
+          "Auto Jump": false,
+          "Smart Aim Visibility": false,
+          "Focus Target": true,
+          "Sort Mode": "Distance",
+          "Deliberate Miss": false,
+          "Miss Threshold": 28,
+          "FOV Cone": true,
+          "Indicator Width": 3,
+          "Visible Lines": false,
+          "Hit Zone": true,
+          "Zone Width": 6,
+          "Zone Opacity": 1,
+          "Zone Fill": false,
+          "Zone Bloom": true,
+          "Zone Motion": true
+        }
+      },
+      "AntiKnockback": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Horizontal": 0,
+          "Vertical": 0,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Backtrack": {
+        "enabled": false,
+        "keybind": 74,
+        "settings": {
+          "Version": "New",
+          "Range Min": 1,
+          "Range Max": 3,
+          "Delay Min": 280,
+          "Delay Max": 480,
+          "Next Backtrack Delay Min": 0,
+          "Next Backtrack Delay Max": 10,
+          "Tracking Buffer": 500,
+          "Chance": 50,
+          "Pause On Hurt Time": false,
+          "Hurt Time": 3,
+          "Target Mode": "Attack",
+          "Time Since Last Attack": 1000,
+          "Release Out Of Reach": true,
+          "Release Distance": 6,
+          "ESP": "Box",
+          "Color": -1,
+          "Gradient": -6862849,
+          "Ghost Model": true,
+          "Tether": true,
+          "Bloom": true,
+          "Through Walls": true,
+          "New Range Min": 0,
+          "New Range Max": 10,
+          "New Delay": 15000,
+          "Only Attack": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Criticals": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Jump",
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoTotem": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Always",
+          "Health": 20,
+          "Include Absorption": false,
+          "Swap Mode": "Direct",
+          "Swap Style": "Legit",
+          "Click Delay": 0,
+          "Click Delay Max": 0,
+          "Offhand Key": true,
+          "Open Inventory": false,
+          "Delay": 0,
+          "Random Delay": 0,
+          "Hotbar Refill": false,
+          "Hotbar Reserves": 1,
+          "In Inventory": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "HoverTotem": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Hotbar Refill": false,
+          "Hotbar Slot": 1,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Mace": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "auto-swap": true,
+          "pick": "Damage",
+          "breach-swap": true,
+          "swap-back": true,
+          "smash-assist": true,
+          "smash-timing": "Delayed",
+          "min-fall": 3,
+          "mobs": false,
+          "silent-aim": true,
+          "aim-range": 6,
+          "turn-speed": 60,
+          "rotation": "Sloth",
+          "lead-turn": true,
+          "stun-slam": "Same Tick",
+          "range-ring": "In Air",
+          "target-mark": true,
+          "Keybind Mode": "Toggle",
+          "Smash Assist": true,
+          "Silent Aim": true,
+          "Min Fall": 3,
+          "Auto Swap": true
+        }
+      },
+      "Lunge Swap": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Legit",
+          "Activation Key": 86,
+          "Swap Back": true,
+          "Swap Back To Slot": false,
+          "Swap Back Slot": 1,
+          "Hold To Lunge": false,
+          "Charge After Swap": true,
+          "Swap Rule": "Detect",
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Totem Hit": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Switch Delay": 30,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Shield Breaker": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Swap Back": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Rod Swap": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Cast Only",
+          "Cast Bind": -1,
+          "Automatic": false,
+          "Attack Held": true,
+          "Range": 6,
+          "Cooldown": 750,
+          "Timeout": 1000,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Reach": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Combat": 6,
+          "Block": 8,
+          "Mode": "Dynamic",
+          "OnlySword": false,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "TriggerBot": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Delay": 0,
+          "Players Only": false,
+          "Smart Delay": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoClicker": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Activation": "Hold",
+          "Left Click": true,
+          "Right Click": false,
+          "CPS": 10,
+          "Right CPS": 10,
+          "Randomize CPS": false,
+          "Min CPS": 8,
+          "Min Right CPS": 8,
+          "Only Weapon": false,
+          "Wait Cooldown": false,
+          "Only Entities": false,
+          "Break Blocks": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoCrystal": {
+        "enabled": false,
+        "keybind": 77,
+        "settings": {
+          "Range": 4,
+          "Target Range": 16,
+          "Break Delay": 1,
+          "Place Delay": 1,
+          "Min Damage": 0,
+          "Face Place Health": 0,
+          "Predict Ticks": 10,
+          "Max Self Damage": 36,
+          "Anti Self": false,
+          "Players": true,
+          "Mobs": false,
+          "Auto Switch": true,
+          "Pause Using Item": true,
+          "Place": true,
+          "Place Obsidian": true,
+          "Obsidian Mode": "Best",
+          "Obsidian Gain": 20,
+          "Obsidian Delay": 1,
+          "Break": true,
+          "Rotation": "Visible",
+          "Turn Speed": 180,
+          "Aim Hold": 1,
+          "Place Range": 4,
+          "Break Range": 4,
+          "Scan Interval": 10,
+          "Response Timeout": 2,
+          "Pause Weakness": false,
+          "Pause On Kill": false,
+          "Kill Pause": 10,
+          "Work with Crystal": true,
+          "Work with Sword": true,
+          "Work with Totem": true,
+          "Work with Fist": true,
+          "Switch Delay Min": 1,
+          "Switch Delay Max": 50,
+          "Place Delay Min": 50,
+          "Place Delay Max": 100,
+          "Break Delay Min": 50,
+          "Break Delay Max": 100,
+          "Swap Back": true,
+          "Swap Back Delay Min": 50,
+          "Swap Back Delay Max": 100,
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65,
+          "Highlight Hold": 0.5,
+          "Highlight Fade": 0.3,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Crystal Optimizer": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AnchorTap": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Delay": 0,
+          "Safe Anchor": false,
+          "Air Replace": false,
+          "Range": 4.1,
+          "Rotation": "Visible",
+          "Auto Switch": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoAnchor": {
+        "enabled": false,
+        "keybind": 78,
+        "settings": {
+          "Range": 5,
+          "Delay": 0,
+          "Auto Switch": true,
+          "Safe Anchor": true,
+          "Shield Block": "Glowstone",
+          "Players": true,
+          "Mobs": false,
+          "Target Range": 14,
+          "Min Damage": 0,
+          "Anti Self": false,
+          "Max Self Damage": 36,
+          "Pause Using Item": false,
+          "Rotation": "Visible",
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65,
+          "Highlight Hold": 0.5,
+          "Highlight Fade": 0.3,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoCart": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Rotation": "Visible",
+          "Turn Speed": 60,
+          "Charge": 20,
+          "Range": 4.5,
+          "Players": true,
+          "Mobs": false,
+          "Target Range": 7,
+          "Min Damage": 6,
+          "Anti Self": true,
+          "Max Self Damage": 10,
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AntiTrap": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Paintings": true,
+          "Item Frames": true,
+          "Minecarts": true,
+          "Falling Blocks": false,
+          "Armor Stands": false,
+          "Banners": false,
+          "Villagers": false,
+          "Horses": false,
+          "Signs": false,
+          "Boats": false,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoWeb": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Range": 4.1,
+          "Target Range": 6,
+          "Delay Per Action": 0,
+          "Rotation": "Visible",
+          "Auto Switch": true,
+          "Pause Using Item": true,
+          "Pause Mining": true,
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65,
+          "Legs": true,
+          "Head": true,
+          "Surround": false,
+          "Upper Surround": false,
+          "Web Predict": false,
+          "Predict Ticks": 2,
+          "Integrate With Trap": false,
+          "Auto Sign": false,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoTrap": {
+        "enabled": false,
+        "keybind": 266,
+        "settings": {
+          "Range": 6,
+          "Target Range": 12,
+          "Delay Per Action": 6,
+          "Rotation": "Visible",
+          "Auto Switch": true,
+          "Pause Using Item": true,
+          "Pause Mining": true,
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65,
+          "Highlight Hold": 0.75,
+          "Highlight Fade": 0.35,
+          "Mode": "Blatant",
+          "Blocks": "Obsidian",
+          "Only Standing": true,
+          "Trap Mode": "Full",
+          "Trap Predict": false,
+          "Predict Ticks": 10,
+          "Predict Sort": true,
+          "Placement Preview": 6,
+          "Turn Speed": 180,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "IgnoreEntity": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "Aim Assist": {
+        "enabled": false,
+        "keybind": 67,
+        "settings": {
+          "Anubis Range": 4,
+          "Anubis FOV": 60,
+          "Anubis Speed": 60,
+          "Anubis Weapons Only": true,
+          "Anubis Vertical": true,
+          "Require Attack": true,
+          "Weapons Only": true,
+          "Players Only": true,
+          "Vertical Assistance": false,
+          "Range": 3,
+          "Aim Cone": 60,
+          "Correction Speed": 60,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "W Tap": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Players Only": true,
+          "Weapons Only": true,
+          "Release Duration": 1,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "Fly": {
+        "enabled": false,
+        "keybind": 61,
+        "settings": {
+          "Speed": 2,
+          "Mode": "Vanilla",
+          "Glide Speed": 0.02
+        }
+      },
+      "Speed": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Speed": 2,
+          "Mode": "Vanilla",
+          "Auto Jump": true,
+          "Only On Ground": false,
+          "Damage Boost": false,
+          "Strafe": 0.8,
+          "Smooth Accel": true,
+          "Collision Boost": 0.02,
+          "Collision Limit": 1
+        }
+      },
+      "Grim Speed": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Collision Boost": 0.03,
+          "Collision Limit": 1,
+          "Sprint Jump": false
+        }
+      },
+      "Target Strafe": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Speed": 1,
+          "Radius": 1,
+          "Direction": "Clockwise",
+          "Auto Jump": false,
+          "Avoid Edges": true
+        }
+      },
+      "Scaffold": {
+        "enabled": false,
+        "keybind": 71,
+        "settings": {
+          "Auto Switch": true,
+          "Safe Walk": false,
+          "Keep Height": false,
+          "Rotation": "Instant",
+          "Turn Speed": 360,
+          "Look Ahead": 0.35,
+          "Range": 4.1,
+          "Delay": 0,
+          "Pause Using Item": true,
+          "Pause Mining": true,
+          "Highlight": true,
+          "Highlight Color Mode": "Theme",
+          "Highlight Color": -1381654,
+          "Highlight Opacity": 0.85,
+          "Highlight Thickness": 0.015,
+          "Highlight Fill": true,
+          "Highlight Fill Opacity": 0.08,
+          "Highlight Glow": 0.65
+        }
+      },
+      "Jesus": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "NoFall": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "NoSlowdown": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Items": true,
+          "Webs": true,
+          "Soul Sand": true
+        }
+      },
+      "No Jump Delay": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Jump Cooldown": 0
+        }
+      },
+      "Auto Sprint": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "ElytraFly": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Speed": 1.5,
+          "Mode": "Boost"
+        }
+      },
+      "EntitySpeed": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Speed": 2
+        }
+      },
+      "Boat Fly": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Speed": 20,
+          "Vertical Speed": 10,
+          "Fall Speed": 0,
+          "Smoothing": 3,
+          "Anti Kick": true
+        }
+      },
+      "AirStuck": {
+        "enabled": false,
+        "keybind": 90,
+        "settings": {}
+      },
+      "ElytraMotion": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Distance": 3,
+          "Swap Chestplate": true,
+          "Use Firework": true,
+          "Legit": false
+        }
+      },
+      "ElytraHelper": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Firework Key": -1,
+          "Auto Start": true,
+          "Fast Start": true,
+          "Combat Relaunch": true,
+          "Relaunch Delay": 175,
+          "Relaunch Firework": true,
+          "Auto Firework": false,
+          "Delay": 650,
+          "Only With Target": false,
+          "Only While Gliding": true
+        }
+      },
+      "Auto Pearl Catch": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Catch Bind": -1,
+          "Direction": "Up",
+          "Timing": "Instant",
+          "Delay": 2,
+          "Turn Speed": 90,
+          "Swap Back": true
+        }
+      },
+      "Wind Charge Hop": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Hop Bind": -1,
+          "Direction": "Up",
+          "Jump": "With Throw",
+          "Swap Back": true
+        }
+      },
+      "Auto MLG": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Fall Distance": 8,
+          "Pick Up": true
+        }
+      },
+      "Fullbright": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Gamma"
+        }
+      },
+      "Zoom": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Zoom Key": 67,
+          "Activation": "Hold",
+          "Magnification": 4,
+          "Scroll Zoom": true,
+          "Remember Magnification": false,
+          "Reduce Sensitivity": true,
+          "Smooth Transition": true,
+          "Transition Time": 0.15
+        }
+      },
+      "ESP": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Corners",
+          "Players": true,
+          "Mobs": true,
+          "Animals": false,
+          "Range": 128,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12,
+          "Max Entities": 128,
+          "Health Bars": true,
+          "Health Width": 3,
+          "Health Text": true,
+          "Notifications": false
+        }
+      },
+      "XRay": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Both",
+          "Range": 32,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12,
+          "Ore Colors": true,
+          "Labels": true,
+          "Overlay Style": "Box",
+          "Max Ores": 512,
+          "Diamond": true,
+          "Emerald": true,
+          "Gold": true,
+          "Iron": true,
+          "Redstone": true,
+          "Lapis": true,
+          "Copper": false,
+          "Coal": false,
+          "Ancient Debris": true,
+          "Quartz": false,
+          "Base Blocks": true
+        }
+      },
+      "No Block Rotation": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {}
+      },
+      "Realistic Water": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Intensity": 100,
+          "Waves": 60,
+          "World reflections": true,
+          "Foam": true,
+          "Caustics": true,
+          "Underwater": true,
+          "Volumetric": false
+        }
+      },
+      "Waving Foliage": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Leaves": true,
+          "Trees": true,
+          "Plants": true,
+          "Strength": 1,
+          "Speed": 1,
+          "Gusts": 60
+        }
+      },
+      "Wet Ground": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Puddles",
+          "Puddles": 45,
+          "Wetness": 50,
+          "Shine": 70,
+          "World reflections": true,
+          "Raindrops": true,
+          "Wetter in rain": true
+        }
+      },
+      "Snow Ground": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Coverage": 100,
+          "Depth": 75,
+          "Sparkle": 30,
+          "Snowfall": true,
+          "Density": 85,
+          "Wind": 35,
+          "Radius": 24,
+          "Quality": "High",
+          "Footsteps": true,
+          "Trail Time": 12
+        }
+      },
+      "Tracers": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Players": true,
+          "Mobs": false,
+          "Animals": false,
+          "Range": 96,
+          "Max Entities": 64,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true
+        }
+      },
+      "Nametags": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Players": true,
+          "Self Nametag": false,
+          "Mobs": false,
+          "Animals": false,
+          "Health": true,
+          "Distance": true,
+          "Items": true,
+          "Ping": true,
+          "Range": 128,
+          "Scale": 1,
+          "Height": 0.25,
+          "Opacity": 0.65,
+          "Background": true
+        }
+      },
+      "NoWeather": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {}
+      },
+      "Chams": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Players": true,
+          "Mobs": false,
+          "Red": 1,
+          "Green": 0.3,
+          "Blue": 0.3,
+          "Theme Colors": true,
+          "Range": 128,
+          "Visible Opacity": 0.3,
+          "Hidden Opacity": 0.55,
+          "Hidden Color": -1077331,
+          "Through Walls": true,
+          "Outline": false,
+          "Max Entities": 32,
+          "Color 1": -16738561,
+          "Color 2": -16111496,
+          "Line Width": 2,
+          "Outline Opacity": 1,
+          "Fill Opacity": 0.25,
+          "Glow Radius": 12,
+          "Glow Intensity": 0.75,
+          "Speed": 0.5,
+          "Gradient Scale": 1,
+          "Render Self": false,
+          "Team Colors": false
+        }
+      },
+      "Hand Chams": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Color 1": -16738561,
+          "Color 2": -16111496,
+          "Line Width": 2,
+          "Outline Opacity": 1,
+          "Fill Opacity": 0.25,
+          "Glow Radius": 12,
+          "Glow Intensity": 0.75,
+          "Speed": 0.5,
+          "Gradient Scale": 1
+        }
+      },
+      "Crystal Chams": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Model": "Vanilla",
+          "Color mode": "Theme",
+          "Color": -1459895,
+          "Opacity": 100,
+          "Glow": true,
+          "Rings": true,
+          "Size": 100,
+          "Spin rate": 100,
+          "Bounce": 100,
+          "Base": "Default"
+        }
+      },
+      "Walk Style": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Natural",
+          "Strength": 100
+        }
+      },
+      "Emotes": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Wheel Key": 66,
+          "Slot 1": "Take the L",
+          "Slot 2": "Floss",
+          "Slot 3": "Maybach Bounce",
+          "Slot 4": "Money Spread",
+          "Third Person": true,
+          "Music Volume": 0.3
+        }
+      },
+      "Pets": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Pet": "Tung Tung Tung Sahur",
+          "Realism": false,
+          "Realistic Pet": "Tung Tung Tung Sahur",
+          "Realistic Size": 1,
+          "Size": 1.3,
+          "Position": "Shoulder",
+          "Sparkle trail": true,
+          "In first person": true,
+          "Speech bubbles": true,
+          "Color mode": "Natural",
+          "Custom color": -1459895,
+          "Dragon finish": "Scales",
+          "Dragon natural colours": false,
+          "Dragon colour": -1459895,
+          "Dragon glow": 50,
+          "Dragon glow colour": -1459895,
+          "Jellyfish finish": "Glass",
+          "Jellyfish natural colours": false,
+          "Jellyfish colour": -1459895,
+          "Jellyfish glow": 70,
+          "Jellyfish glow colour": -1459895,
+          "Rune Orb finish": "Glass",
+          "Rune Orb natural colours": false,
+          "Rune Orb colour": -1459895,
+          "Rune Orb glow": 70,
+          "Rune Orb glow colour": -1459895,
+          "Ghost finish": "Wisp",
+          "Ghost natural colours": false,
+          "Ghost colour": -1459895,
+          "Ghost glow": 50,
+          "Ghost glow colour": -1459895
+        }
+      },
+      "Crypto Pets": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Count": 4,
+          "Size": 1.3,
+          "Radius": 1.2,
+          "Orbit speed": 1,
+          "Sparkle trail": true,
+          "In first person": true,
+          "Bitcoin": true,
+          "Solana": true,
+          "Ethereum": true,
+          "Litecoin": true
+        }
+      },
+      "ItemESP": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Range": 48,
+          "Max Items": 128,
+          "Mode": "Box",
+          "XP Orbs": false,
+          "Labels": true,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.25,
+          "Through Walls": true,
+          "Fill Opacity": 0.12
+        }
+      },
+      "TimeChanger": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Time": 6000
+        }
+      },
+      "Animations": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Swing": "Module 6",
+          "Only with aura": false,
+          "Legacy Strength": 20,
+          "Swing Strength": 8,
+          "Angle": 100,
+          "Turn": 0,
+          "Down Strength": 0,
+          "Distance": 0.25,
+          "Smooth Motion": true,
+          "Smooth Amount": 0.65,
+          "Motion Curve": 1,
+          "Item 360": false,
+          "Spin Axis": "X",
+          "Spin Speed": 3.6,
+          "Slow": false,
+          "Speed": 12,
+          "Duration": 1,
+          "Strength": 1,
+          "Only During Swing": false,
+          "Equip Motion": false,
+          "Animate Offhand": false
+        }
+      },
+      "ViewModel": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Main Scale": 1,
+          "Main X": 0,
+          "Main Y": 0,
+          "Main Z": 0,
+          "Main Pitch": 0,
+          "Main Yaw": 0,
+          "Main Roll": 0,
+          "Off Scale": 1,
+          "Off X": 0,
+          "Off Y": 0,
+          "Off Z": 0,
+          "Off Pitch": 0,
+          "Off Yaw": 0,
+          "Off Roll": 0
+        }
+      },
+      "Removals": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "hurtCam": true,
+          "scoreboard": true,
+          "bossBar": false,
+          "portal": false,
+          "fire": false,
+          "clip": false,
+          "water": false,
+          "nausea": false,
+          "blindness": false,
+          "darkness": false,
+          "pumpkin": false,
+          "fov": false,
+          "breakParticles": false,
+          "weather": false,
+          "glowing": false,
+          "lava": false,
+          "beacon": false,
+          "weatherSound": false,
+          "phantoms": false,
+          "waterSound": false,
+          "lavaSound": false
+        }
+      },
+      "GUI Animation": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Player List": true,
+          "Inventory": true,
+          "Camera Zoom": false,
+          "Chunk Update": true,
+          "Perspective Change": false,
+          "Chat Messages": true,
+          "Items": true,
+          "Chunk Animation": "Quart",
+          "Speed": 6
+        }
+      },
+      "3D UI": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Screens": "Inventory",
+          "Side": "Right",
+          "Menu Angle": 14,
+          "Menu Screen Height": 76,
+          "Camera Distance": 1.1,
+          "Camera Offset": 0.5,
+          "Camera Height": 0.1,
+          "Camera Pitch": 3,
+          "Transition": 320,
+          "Dim Background": false,
+          "Show HUD": true,
+          "Player Facing": "Forward",
+          "Player Turn": 180
+        }
+      },
+      "World Menu": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Placement": "Follow",
+          "Close Distance": 15,
+          "Menu Height": 50,
+          "Panel Size": 1.5
+        }
+      },
+      "Line Glyphs": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Count": 70,
+          "Slow Speed": false,
+          "Color": "Theme"
+        }
+      },
+      "Pearl Particles": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Color": -8866817,
+          "Spawn Rate": 10,
+          "Size": 0.3,
+          "Lifetime": 0.5,
+          "Spread": 0.2,
+          "Gravity": 0.008,
+          "Fade Speed": 2,
+          "Color Animation": false
+        }
+      },
+      "Sky Shader": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Voronoi",
+          "Speed": 1.2,
+          "Scale": 5,
+          "Intensity": 0.01,
+          "Alpha": 1,
+          "Theme Color": true,
+          "Custom Color": -1,
+          "Lightning Rate": 1
+        }
+      },
+      "Sword Models": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Model": "Bayonet",
+          "Finish": "Galaxy",
+          "Model Scale": 1,
+          "Hand X": 0,
+          "Hand Y": 0,
+          "Hand Z": 0,
+          "Inspect Key": 39,
+          "Inspect Speed": 2,
+          "Idle Motion": true,
+          "Enchantment Glint": true,
+          "Reset Defaults": false
+        }
+      },
+      "StorageESP": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Chests": true,
+          "Ender Chests": true,
+          "Shulkers": true,
+          "Barrels": false,
+          "Spawners": true,
+          "Hoppers": false,
+          "Furnaces": false,
+          "Blast Furnaces": false,
+          "Smokers": false,
+          "Dispensers": false,
+          "Droppers": false,
+          "Crafters": false,
+          "Brewing Stands": false,
+          "Beehives": false,
+          "Decorated Pots": false,
+          "Chiseled Bookshelves": false,
+          "Jukeboxes": false,
+          "Range": 64,
+          "Max Blocks": 256,
+          "Mode": "Filled",
+          "Labels": true,
+          "Label Range": 128,
+          "Max Labels": 64,
+          "Label Scale": 1,
+          "Label Icons": true,
+          "Hide Overlaps": true,
+          "Boxes": true,
+          "Tracers": false,
+          "Tracer Origin": "Crosshair",
+          "Tracer Range": 64,
+          "Max Tracers": 64,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12
+        }
+      },
+      "Player Trail": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Ribbon",
+          "Alpha Curve": "LINEAR",
+          "Width Curve": "TAPER_TAIL",
+          "Snapshot Interval": 1.2,
+          "Ghost Lifetime": 2.4,
+          "Maximum Ghosts": 6,
+          "Ghost Opacity": 0.45,
+          "Ghost Style": "Original",
+          "Ghost Fade": "Smooth",
+          "Player": true,
+          "Entities": false,
+          "Projectiles": true,
+          "Full Body": true,
+          "Width": 0.12,
+          "Lifetime": 1.2,
+          "Bloom": true,
+          "Smoothing": true,
+          "Color": -1381654,
+          "Gradient": -6250336,
+          "Trail Particles": true,
+          "Particle Density": 1
+        }
+      },
+      "HitFX": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Preset": "Clean",
+          "Screen Impact": false,
+          "Ring Thickness": 0.045,
+          "Particle Type": "Star",
+          "Amount": 18,
+          "Size": 0.08,
+          "Lifetime": 0.8,
+          "Maximum": 1000,
+          "Distance": 64,
+          "Theme Colors": true,
+          "Color": -1381654,
+          "Gradient": -6250336,
+          "Bloom": true,
+          "Particles": true,
+          "Hit Rings": true,
+          "Ring Size": 0.8,
+          "Ring Speed": 1,
+          "Entity Hit Color": false,
+          "Hit Trails": true,
+          "Ring Fade": 0.7,
+          "Bloom Count": 15,
+          "Bloom Size": 0.25,
+          "Bloom Lifetime": 1.5,
+          "Bloom Spread": 0.08,
+          "Bloom Gravity": 0.015,
+          "Bloom Fade Speed": 1,
+          "Bloom Color Animation": false
+        }
+      },
+      "KillFX": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Soul Pyre",
+          "Colors": "Style",
+          "Primary Color": -10101505,
+          "Secondary Color": -32547,
+          "Bloom": true,
+          "Sound": true,
+          "Volume": 1,
+          "Render Distance": 48
+        }
+      },
+      "Halloween": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Intensity": "Balanced",
+          "Harvest Moon": true,
+          "Cinderfall": true,
+          "Haunted Combat": true,
+          "Soul Harvest": true,
+          "After Dark Menu": true
+        }
+      },
+      "Item Physic": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Physics": "Normal"
+        }
+      },
+      "Damage Markers": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Size": 1,
+          "Life Time": 1000,
+          "Self Damage": true,
+          "Friend Hits": true,
+          "Color": "Damage",
+          "Custom Color": -48060
+        }
+      },
+      "WorldLyrics": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Dreamy",
+          "Motion": "Wave",
+          "Density": 16,
+          "Size": 1,
+          "Color": -724993,
+          "Gradient": true,
+          "Glow": true,
+          "Through Walls": true
+        }
+      },
+      "Island Lyrics": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {}
+      },
+      "EchoHand": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Echo Trail",
+          "Echo Trail": true,
+          "Strength": 0.75,
+          "Radius": 11,
+          "Trail": 0.84,
+          "Lag": 1.15,
+          "Color": -924394030,
+          "Outside Only": true,
+          "Flame Color": "Custom",
+          "Flame Color Value": -419430401,
+          "Flame Strength": 0.85,
+          "Rise Speed": 0,
+          "Wobble": 0.65,
+          "Length": 0.95,
+          "Flame Brightness": 0.9,
+          "Width": 1,
+          "Fire": 1,
+          "Turbulence": 1,
+          "Only Items": false
+        }
+      },
+      "Flame Hands": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Hands": "Both",
+          "Render Mode": "Glow",
+          "Color Mode": "Static",
+          "Primary Color": -45036,
+          "Secondary Color": -14336,
+          "Size": 0.25,
+          "Density": 100,
+          "Lifetime": 0.35,
+          "Buoyancy": 0.5,
+          "Turbulence": 0.3,
+          "Inertia Lag": 0.5,
+          "Only When Holding": false
+        }
+      },
+      "Hit Sounds": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Sound": "Attack Crit",
+          "Volume": 1,
+          "Pitch": 1,
+          "Mob Sounds": true,
+          "Mute normal hit sounds": true,
+          "Pitch Random": 0,
+          "Only Players": false,
+          "Only Crit": false,
+          "Random Sound": false,
+          "Second Sound": "None"
+        }
+      },
+      "Player Model": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Scale": 1,
+          "Show Timing": false
+        }
+      },
+      "Skin Changer": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Skin": "None",
+          "Model": "Auto",
+          "Copy Player": ""
+        }
+      },
+      "Capes": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Cape": "MineCon 2011"
+        }
+      },
+      "JumpFX": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Vortex",
+          "Trigger": "Land",
+          "Maximum Radius": 1,
+          "Pulse Duration": 1,
+          "Wave Width": 0.9,
+          "Outline Thickness": 0.04,
+          "Color Theme": "Custom",
+          "Color": -15204097,
+          "Opacity": 0.35,
+          "Glow Intensity": 2,
+          "Circle Colour": -9452545,
+          "Circle Colour 2": -3703297,
+          "Circle Size": 1.6,
+          "Circle Duration": 0.9,
+          "Circle Through Walls": false,
+          "Radius": 0.6,
+          "Points": 16,
+          "Only Sprinting": false
+        }
+      },
+      "Block Overlay": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Transition": 240,
+          "Color Mode": "Theme",
+          "Color": -1381654,
+          "Outline Opacity": 0.85,
+          "Outline Thickness": 0.015,
+          "Fill": true,
+          "Fill Opacity": 0.15,
+          "Glow": 1.5
+        }
+      },
+      "TargetAura": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Orbit",
+          "Source": "Auto",
+          "Speed": 0.65,
+          "Width": 0.045,
+          "Particles Per Second": 18,
+          "Bloom": true,
+          "Theme Colors": true,
+          "Color": -1381654,
+          "Gradient": -6250336
+        }
+      },
+      "SelfVisuals": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Hologram",
+          "Rainbow Speed": 0.18,
+          "Direction": "Downward",
+          "Gradient Scale": 0.5,
+          "Saturation": 0.62,
+          "Brightness": 0.95,
+          "Model Opacity": 1,
+          "Outline": true,
+          "Outline Color": -1,
+          "Outline Thickness": 1.5,
+          "Outline Opacity": 0.7,
+          "Outline Bloom": false,
+          "Model Bloom": false,
+          "Affect Cape": false,
+          "Comet Size": 0.055,
+          "Orbit Speed": 0.32,
+          "Orbit Radius": 0.52,
+          "Trail Length": 0.24,
+          "Glow Intensity": 1,
+          "Comet Bloom": true,
+          "Theme Colors": true,
+          "Comet Color": -1381654,
+          "Tail Color": -6250336,
+          "Glass Opacity": 0.62,
+          "Refraction Strength": 3.5,
+          "Surface Flow": 0.65,
+          "Gloss": 0.78,
+          "Edge Highlight": 0.8,
+          "Iridescence": 0.18,
+          "Enhanced Refraction": true,
+          "Theme Palette": false,
+          "Primary Color": -15814,
+          "Secondary Color": -14018044,
+          "Shading": 0.6,
+          "Pattern Scale": 1,
+          "Pattern Speed": 0.25,
+          "Affect Armor": false,
+          "Affect Held Items": false,
+          "First Person Arms": false,
+          "Third Person": true
+        }
+      },
+      "WorldColor": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Saturation": 1,
+          "Contrast": 1,
+          "Exposure": 0,
+          "Gamma": 1,
+          "Tint": -1,
+          "Shadow Tint": -1,
+          "Highlight Tint": -1,
+          "Vignette": 0,
+          "Ambient Color": -5342721,
+          "Ambient Strength": 0
+        }
+      },
+      "Motion Blur": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Smooth",
+          "Strength": 0.1,
+          "Quality": "Low",
+          "Max Length": 12
+        }
+      },
+      "Ambient Particles": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Both",
+          "Radius": 12,
+          "Height": 10,
+          "Density": 160,
+          "Lifetime": 5,
+          "Speed": 1.5,
+          "Vertical Travel": 3,
+          "Sideways Travel": 2.5,
+          "Motion Period": 5,
+          "Maximum Particles": 1536,
+          "Size": 0.05,
+          "Comet Count": 12,
+          "Trail Length": 0.8,
+          "Trail Width": 0.025,
+          "Theme Colors": true,
+          "Color": -1517057,
+          "Tail Color": -6794006,
+          "Opacity": 0.7,
+          "Bloom": true
+        }
+      },
+      "Astral Weapon Trails": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Astral",
+          "Trail Duration": 0.28,
+          "Width": 0.65,
+          "Intensity": 1,
+          "Theme Colors": true,
+          "Primary Color": -8790017,
+          "Secondary Color": -9142785,
+          "Bloom": true,
+          "Sparks": true,
+          "First Person": true,
+          "Motion Smoothing": true
+        }
+      },
+      "Celestial Weather": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Meteor Shower",
+          "Density": 1,
+          "Speed": 1,
+          "Size": 1,
+          "Theme Colors": true,
+          "Color": -2561281,
+          "Secondary Color": -6059009,
+          "Bloom": true,
+          "Radius": 28,
+          "Wind Strength": 0.8,
+          "Surface Impacts": true,
+          "Render Distance": 80,
+          "Dimension Filter": "Overworld",
+          "Indoors": "Fade"
+        }
+      },
+      "TargetHUD": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Equipment Pos": "Below",
+          "Health Bar": "Below",
+          "Hands items": "Right"
+        }
+      },
+      "Staff List": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Player Heads": true,
+          "Alerts": true,
+          "Staff Names": ""
+        }
+      },
+      "CustomCrosshair": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Style": "Star of David",
+          "Drawing": "000000000000080010002000000eb8000002000400080000000000000",
+          "Size": 7,
+          "Thickness": 1,
+          "Theme Color": true,
+          "Color": -16737281,
+          "Outline": false,
+          "Spin": true,
+          "Spin Speed": 180,
+          "Click Spin": false,
+          "Click Spin Time": 350
+        }
+      },
+      "Click Pulse": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Trigger": "Both",
+          "Size": 14,
+          "Duration": 350,
+          "Thickness": 2,
+          "Theme Color": true,
+          "Color": -1
+        }
+      },
+      "Freelook": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Distance": 4,
+          "Activation": "Toggle"
+        }
+      },
+      "HUD": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "HUD Font": "SF Pro",
+          "Staff Names": "",
+          "Watermark": true,
+          "Module List": true,
+          "Info Panel": true,
+          "Keybinds": true,
+          "Potions": true,
+          "Armor": true,
+          "Speed": true,
+          "Inventory": true,
+          "Cooldowns": true,
+          "Radar": false,
+          "Keystrokes": true,
+          "Music Bar": false,
+          "Watermark User": true,
+          "Watermark IP": true,
+          "Watermark FPS": true,
+          "Watermark Time": true,
+          "Watermark Logo Side": "Left",
+          "Keybind Display": "Always",
+          "Cooldown Items": "Combat",
+          "Inventory Header": true,
+          "Radar Range": 47,
+          "Radar Mobs": false,
+          "Keystrokes Mouse": true,
+          "Keystrokes Space": true,
+          "Keystrokes CPS": true,
+          "Keystrokes Arrows": false,
+          "Keystrokes Padding": 5,
+          "Keystrokes BG Alpha": 150,
+          "Keystrokes Shadow": true,
+          "Music Layout": "Bottom",
+          "Music Progress": true,
+          "Music Time": true,
+          "Armor Layout": "Horizontal",
+          "Armor Spacing": 5,
+          "Armor Durability": "Percent",
+          "Armor Bars": true,
+          "Armor Background": false,
+          "Armor Empty Slots": true,
+          "Armor Reverse": false,
+          "Armor Held Items": false,
+          "Speed Header": -1291845632,
+          "Speed Background": -1291845632,
+          "Speed Line": -1841171,
+          "Blur Panels": true,
+          "Light Sweep": true
+        }
+      },
+      "CustomSky": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Sky Style": "Nebula",
+          "Animation Speed": 0.5,
+          "Stars": true,
+          "Star Brightness": 0.65,
+          "Clouds": false,
+          "Match Fog": true,
+          "Fog Distance": 1,
+          "Nebula Brightness": 1,
+          "Nebula Saturation": 0.9,
+          "Nebula Intensity": 0.85,
+          "Nebula Animation Speed": 1,
+          "Nebula Motion": "Flow",
+          "Nebula Flow Strength": 0.35,
+          "Nebula Scale": 1,
+          "Nebula Color": -1,
+          "Star Density": 0.45,
+          "Nebula Rotation Speed": 0.02,
+          "Show Vanilla Sun": false,
+          "Show Vanilla Moon": false,
+          "Horizon Blend": true,
+          "Exposure": 1,
+          "Rotation Speed": 0.02,
+          "Sky Quality": "High",
+          "Caustic Scale": 5,
+          "Caustic Intensity": 0.65,
+          "Caustic Distortion": 0.8,
+          "Ocean Base Color": -16635057,
+          "Ocean Highlight Color": -12133155
+        }
+      },
+      "Stretched Res": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Stretch": 1.33
+        }
+      },
+      "China Hat": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Cone",
+          "Kippah Color": -15258800,
+          "Star Color": -7517,
+          "Kippah Size": 0.22,
+          "Kippah Height": 0.08,
+          "Kippah Offset": 0.005,
+          "Accessory Size": 1,
+          "Accessory Opacity": 1,
+          "Self": true,
+          "Other Players": false,
+          "Theme Colors": true,
+          "Top Color": -3429889,
+          "Rim Color": -8890948,
+          "Radius": 0.6,
+          "Height": 0.3,
+          "Offset": 0.04,
+          "Opacity": 0.65,
+          "Outline": true,
+          "Horn Color": -61184,
+          "Horn Theme": false,
+          "Fire Color": -42752,
+          "Fire Core Color": -2304,
+          "Fire Theme": false,
+          "Fire Size": 1,
+          "Fire Heat": 1
+        }
+      },
+      "Wings": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Self": true,
+          "Friends": true,
+          "Others": false,
+          "Size": 1,
+          "Custom Colors": true,
+          "Color 1": -52586,
+          "Color 2": -13461761,
+          "Style": "Luminous",
+          "Dragon Color": -1
+        }
+      },
+      "Headless Korblox": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Self": true,
+          "Other Players": false,
+          "Headless": true,
+          "Hide Helmets": true,
+          "Korblox": true,
+          "Leg": "Right",
+          "Length": 1,
+          "Thickness": 1,
+          "Hip Color": -14935272,
+          "Tip Color": -10178636,
+          "Tip Glow": 0.3
+        }
+      },
+      "LARP": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Share Appearance": false,
+          "Receive Cosmetics": true
+        }
+      },
+      "Name Changer": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Name": "lol"
+        }
+      },
+      "Performance": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Chunk Updates": "Unchanged",
+          "Streaming FPS Limit": true,
+          "Streaming FPS": 120
+        }
+      },
+      "AutoTool": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Switch Back": true,
+          "Protect Tools": true
+        }
+      },
+      "Prime Chunk Finder": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Scan Radius": 8,
+          "Tracers": true,
+          "Labels": true,
+          "Notifications": true,
+          "Chat Alerts": true,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12
+        }
+      },
+      "Freecam": {
+        "enabled": false,
+        "keybind": 85,
+        "settings": {
+          "Speed": 1,
+          "Vertical": 1,
+          "Smooth": true,
+          "Body": true,
+          "Hands": true,
+          "Keys Move Body": false,
+          "Keep Walking": true,
+          "Scroll Speed": true,
+          "Reset Scroll Speed": true,
+          "Chunks": 32,
+          "Activation": "Toggle"
+        }
+      },
+      "SmoothCamera": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Mode": "Default",
+          "Enable First POV": false,
+          "Reset On Perspective": true,
+          "Horizontal Factor": 0.9,
+          "Vertical Factor": 0.93,
+          "Smooth Horizontal Speed": 2.2,
+          "Smooth Vertical Speed": 1.4
+        }
+      },
+      "Fake Lag": {
+        "enabled": false,
+        "keybind": 74,
+        "settings": {
+          "Delay": 1000,
+          "Grim Compatibility": false,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoArmor": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Diamond": true,
+          "Netherite": true,
+          "Gold": true,
+          "Iron": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "AutoEat": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Hunger": 14
+        }
+      },
+      "ChestStealer": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Delay": 2
+        }
+      },
+      "AutoRespawn": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "AutoDisconnect": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Health": 4
+        }
+      },
+      "InvCleaner": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Dirt": false,
+          "Cobble": false,
+          "Gravel": true,
+          "Seeds": true,
+          "Rotten Flesh": true
+        }
+      },
+      "MCFriend": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {}
+      },
+      "AutoGap": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Health": 14,
+          "Golden Apple": true,
+          "Enchanted": true,
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "No Break Delay": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "Fast Use": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Use Interval": 1,
+          "Blocks": true,
+          "Projectiles": true,
+          "Other Items": true
+        }
+      },
+      "Auto Drain": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Range": 4.5,
+          "Delay": 2,
+          "Waterlogged": false,
+          "Ignore My Water": true
+        }
+      },
+      "SusChunkFinder": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Scan Radius": 4,
+          "Sections Per Tick": 2,
+          "Rescan Seconds": 2,
+          "Marker Y": 64,
+          "Max Markers": 64,
+          "Marker Style": "Filled",
+          "Labels": true,
+          "Tracers": false,
+          "Notifications": true,
+          "Chat Alerts": true,
+          "Alert Sound": false,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12,
+          "Max Scan Y": 48,
+          "Min Mature Clusters": 8,
+          "Min Mature Percent": 80,
+          "Sensitivity": 3,
+          "Min Scan Y": -64,
+          "Amethyst Light": true,
+          "Kelp": true,
+          "Bamboo": true,
+          "Berries": true,
+          "Vines": true,
+          "Dripstone": true,
+          "Smart Mode": true,
+          "Merge Radius": 1,
+          "Centroid Marker": true
+        }
+      },
+      "SpawnerFinder": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Scan Radius": 4,
+          "Sections Per Tick": 2,
+          "Rescan Seconds": 2,
+          "Marker Y": 64,
+          "Max Markers": 64,
+          "Marker Style": "Filled",
+          "Labels": true,
+          "Tracers": false,
+          "Notifications": true,
+          "Chat Alerts": true,
+          "Alert Sound": false,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12,
+          "Trial Spawners": false,
+          "Spawner Boxes": true,
+          "Spawner Labels": true,
+          "Range Rings": true,
+          "Spawner Tracers": false
+        }
+      },
+      "Base Finder": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Scan Radius": 4,
+          "Sections Per Tick": 2,
+          "Rescan Seconds": 2,
+          "Marker Y": 64,
+          "Max Markers": 64,
+          "Marker Style": "Filled",
+          "Labels": true,
+          "Tracers": false,
+          "Notifications": true,
+          "Chat Alerts": true,
+          "Alert Sound": false,
+          "Color": "Theme",
+          "Custom Color": -4291585,
+          "Line Width": 1.5,
+          "Through Walls": true,
+          "Fill Opacity": 0.12,
+          "Detection": "Balanced",
+          "Min Storage": 4,
+          "Min Utilities": 2,
+          "Min Ender Chests": 1,
+          "Min Scan Y": -64,
+          "Max Scan Y": 60,
+          "Terrain Clues": true,
+          "Base Boxes": true,
+          "Base Style": "Box",
+          "Visibility Diagnostic": false,
+          "Honey Clues": true
+        }
+      },
+      "Auto Sell": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Menu Title": "Sell",
+          "Min Cycle Delay": 1,
+          "Max Cycle Delay": 3,
+          "Min Click Delay": 1,
+          "Max Click Delay": 3,
+          "Menu Open Wait": 3,
+          "Randomize Delays": true,
+          "Show Messages": true,
+          "Show Stats": true,
+          "Background Mode": true,
+          "Item Mode": "Selected items",
+          "Protect Hotbar": true,
+          "Protect Named Items": true,
+          "Protect Enchanted Items": true,
+          "Protect Filled Containers": true,
+          "Selection Version": "1",
+          "Selection Error": "",
+          "Selected Item 1": "",
+          "Excluded Item 1": "",
+          "Selected Item 2": "",
+          "Excluded Item 2": "",
+          "Selected Item 3": "",
+          "Excluded Item 3": "",
+          "Selected Item 4": "",
+          "Excluded Item 4": "",
+          "Selected Item 5": "",
+          "Excluded Item 5": "",
+          "Selected Item 6": "",
+          "Excluded Item 6": "",
+          "Selected Item 7": "",
+          "Excluded Item 7": "",
+          "Selected Item 8": "",
+          "Excluded Item 8": "",
+          "Selected Item 9": "",
+          "Excluded Item 9": "",
+          "Selected Item 10": "",
+          "Excluded Item 10": "",
+          "Selected Item 11": "",
+          "Excluded Item 11": "",
+          "Selected Item 12": "",
+          "Excluded Item 12": "",
+          "Selected Item 13": "",
+          "Excluded Item 13": "",
+          "Selected Item 14": "",
+          "Excluded Item 14": "",
+          "Selected Item 15": "",
+          "Excluded Item 15": "",
+          "Selected Item 16": "",
+          "Excluded Item 16": "",
+          "Selected Item 17": "",
+          "Excluded Item 17": "",
+          "Selected Item 18": "",
+          "Excluded Item 18": "",
+          "Selected Item 19": "",
+          "Excluded Item 19": "",
+          "Selected Item 20": "",
+          "Excluded Item 20": "",
+          "Selected Item 21": "",
+          "Excluded Item 21": "",
+          "Selected Item 22": "",
+          "Excluded Item 22": "",
+          "Selected Item 23": "",
+          "Excluded Item 23": "",
+          "Selected Item 24": "",
+          "Excluded Item 24": "",
+          "Selected Item 25": "",
+          "Excluded Item 25": "",
+          "Selected Item 26": "",
+          "Excluded Item 26": "",
+          "Selected Item 27": "",
+          "Excluded Item 27": "",
+          "Selected Item 28": "",
+          "Excluded Item 28": "",
+          "Selected Item 29": "",
+          "Excluded Item 29": "",
+          "Selected Item 30": "",
+          "Excluded Item 30": "",
+          "Selected Item 31": "",
+          "Excluded Item 31": "",
+          "Selected Item 32": "",
+          "Excluded Item 32": ""
+        }
+      },
+      "Home Macro": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Home Slot": 1,
+          "Chat Feedback": true
+        }
+      },
+      "Light Debug": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Max Y": -50,
+          "Chunk Radius": 8,
+          "Alpha": 160,
+          "Render Limit": 16384
+        }
+      },
+      "Motion Scanner": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Opacity": 140,
+          "Sensitivity": 1,
+          "HUD Notification": true,
+          "Sound Notification": true,
+          "Chat Notifications": true,
+          "Show Coords": true,
+          "Show Tracers": false,
+          "Tracers Alpha": 70,
+          "Highlight Color": -14122241
+        }
+      },
+      "Holes ESP": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Opacity": 60,
+          "1x1 Color": -6283024,
+          "3x1 Color": -12058494,
+          "Marker Limit": 4096
+        }
+      },
+      "Air Place": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Legit": false,
+          "Range": 2.5,
+          "Delay": 0
+        }
+      },
+      "Auto Farm": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Legit": false,
+          "Range": 4
+        }
+      },
+      "Auto Tunnel": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Legit": false,
+          "Width": "1x2",
+          "Reach": 4,
+          "Base finder": false,
+          "Hazard scan": 6,
+          "Avoid lava": true,
+          "Avoid water": true,
+          "Avoid drops": true,
+          "Avoid gravel": false,
+          "Detour": 4,
+          "Storage Chests": true,
+          "Storage Barrels": true,
+          "Storage Ender Chests": true,
+          "Storage Hoppers": true,
+          "Storage Spawners": true,
+          "Storage Shulker Boxes": true,
+          "Blocks to flag": 5,
+          "Skip dungeons": true,
+          "Ignore near start": 48,
+          "On find": "Notify and stop",
+          "Log finds": true,
+          "Save tool at": 30,
+          "Stop at health": 8
+        }
+      },
+      "FakePay": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Spoof Money": false,
+          "Fake Balance": 1000000,
+          "Balance Billions": 0,
+          "Deduct Payments": true,
+          "Action Bar": true,
+          "Sound": true,
+          "Hide Errors": false
+        }
+      },
+      "Fake Spawner": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Preview Count": 1,
+          "Enchant Glint": false
+        }
+      },
+      "Spin Bot": {
+        "enabled": false,
+        "keybind": 89,
+        "settings": {
+          "Speed": 1440,
+          "Direction": "Clockwise",
+          "Keybind Mode": "Toggle"
+        }
+      },
+      "S.O.C": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Share Appearance": false,
+          "Receive Cosmetics": true
+        }
+      },
+      "CrazyGame": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {
+          "Effect": "Rainbow",
+          "Cycle Speed": 200
+        }
+      },
+      "ChatCommands": {
+        "enabled": false,
+        "keybind": -1,
+        "settings": {}
+      },
+      "DualAura": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Crystal": true,
+          "Crystal CPS": 20,
+          "Per Tick": 3,
+          "Anchor": true,
+          "Anchor APS": 100,
+          "Target Range": 8,
+          "Place Range": 4.5,
+          "Min Damage": 2,
+          "Max Self Damage": 10,
+          "Players": true,
+          "Mobs": false,
+          "Rotations": true,
+          "Anti Self": false
+        }
+      },
+      "AutoGG": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Kill Window": 4,
+          "Delay": 1,
+          "Message": "gg {name}"
+        }
+      },
+      "AutoDuel": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Auto Accept": true,
+          "Auto Invite": false,
+          "Invite Target": "",
+          "Invite Delay": 5,
+          "Revenge": true,
+          "Revenge Delay": 3
+        }
+      },
+      "HitSelects": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "i-Frame Guard": true,
+          "Hurt Block": 3,
+          "Trade Guard": true,
+          "Charge": 0.9,
+          "Charge Ticks": 20,
+          "Guard Range": 4,
+          "Players Only": true
+        }
+      },
+      "AntiCrystal": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Break": true,
+          "Break Range": 4.5,
+          "Self Damage": 4,
+          "Per Tick": 2,
+          "Surround": true,
+          "Enemy Range": 8,
+          "Place Range": 4.5,
+          "Top": true
+        }
+      },
+      "AutoCity": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Enemy Range": 8,
+          "Break Range": 4.5,
+          "Head Too": true,
+          "Re-break Delay": 6
+        }
+      },
+      "HoleFiller": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Enemy Range": 8,
+          "Place Range": 4.5,
+          "Scan Radius": 4,
+          "Max Per Tick": 2
+        }
+      },
+      "AutoHopSmash": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Range": 5,
+          "Cooldown": 60,
+          "Players": true,
+          "Mobs": false
+        }
+      },
+      "BedAura": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "APS": 20,
+          "Target Range": 8,
+          "Place Range": 4.5,
+          "Min Damage": 2,
+          "Max Self Damage": 10,
+          "Players": true,
+          "Mobs": false
+        }
+      },
+      "AutoPearlChase": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Trigger Range": 7,
+          "Max Distance": 28,
+          "Cooldown": 80,
+          "Lead": 5,
+          "Players": true,
+          "Swap Back": true
+        }
+      },
+      "Timer": {
+        "enabled": true,
+        "keybind": -1,
+        "settings": {
+          "Value": 1.2,
+          "Timeout": false,
+          "Timeout Value": 5
+        }
+      }
+    }
+  }
+}
