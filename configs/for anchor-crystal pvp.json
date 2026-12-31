@@ -4716,9 +4716,6 @@
         "Show Name": true,
         "Color": -43691
       }
-    }
-  }
-}
     },
     "Void Esp": {
       "enabled": false,
@@ -4964,4 +4961,5 @@
       }
     }
   }
+}
 }
