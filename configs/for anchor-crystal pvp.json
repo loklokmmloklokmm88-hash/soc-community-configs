@@ -5,8 +5,8 @@
   "minecraftVersion": "1.21.11",
   "larpVersion": "2.2.6",
   "schemaVersion": 2,
-  "config": 
-  "schema": 2,
+  "config": {
+    "schema": 2,
   "ui": {
     "category": "MISC",
     "clickGui": {
@@ -4716,6 +4716,9 @@
         "Show Name": true,
         "Color": -43691
       }
+    }
+  }
+}
     },
     "Void Esp": {
       "enabled": false,
