@@ -1783,7 +1783,7 @@
       }
     },
     "Staff List": {
-      "enabled": true,
+      "enabled": false,
       "keybind": -1,
       "settings": {
         "Player Heads": true,
@@ -1846,8 +1846,8 @@
         "Radar": false,
         "Keystrokes": true,
         "Music Bar": false,
-        "Watermark User": true,
-        "Watermark IP": true,
+        "Watermark User": false,
+        "Watermark IP": false,
         "Watermark FPS": true,
         "Watermark Time": true,
         "Watermark Logo Side": "Left",
