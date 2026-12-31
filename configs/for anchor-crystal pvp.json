@@ -4639,7 +4639,7 @@
       "enabled": false,
       "keybind": -1,
       "settings": {
-        "Password": "c1a2t3l4e5a6n",
+        "Password": "",
         "Delay": 2.0,
         "Whisper": true
       }
